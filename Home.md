@@ -27,3 +27,11 @@ Objetos de valor:
 > Rodadas: Quantidade de Kills, Quantidade de Mortes, Usuário
 
 > Campeonato possui imagem de divulgação e jogo
+
+
+
+## Diagram
+
+[View Diagram on Lucidchart here](https://lucid.app/lucidchart/e276ee4b-635a-40a6-98d4-12954d700b67/view?page=HWEp-vi-RSFO#)
+
+![Diagram](https://github.com/oliveira086/firstPlayerWinner/blob/main/readme/FPW-DIAGRAM.png?raw=true)
